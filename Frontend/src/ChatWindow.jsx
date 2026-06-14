@@ -5,8 +5,7 @@ import { useContext, useState, useEffect, useCallback, useRef } from "react";
 import { ScaleLoader } from "react-spinners";
 
 // Updated: Uses environment variable for production deployment, falls back to localhost
-const API_ENDPOINT = import.meta.env.VITE_API_URL || "http://localhost:8080/api/chat";
-
+const API_ENDPOINT = "https://sigmagpt-backend.onrender.com/api/chat";
 function ChatWindow() {
     // ── Context ────────────────────────────────────────────────────────────
     const {
